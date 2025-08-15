@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="section left">
+      <header class="header">
+        <h3>Mortgage Calculator</h3>
+        <button class="clear-button">Clear All</button>
+      </header>
+      <label for="amount" class="amount">
+          Mortgage Amount
+          <div class="input-div">
+            <input type="number" id="amount" name="amount" class="input">
+            <div class="dollar">$</div>
+          </div>
+        </label>
+        <div class="input-grid">
+          <label for="years">
+            Mortgage Term
+            <div class="input-div">
+              <input type="number" id="years" name="years" class="input">
+              <div class="icon">years</div>
+            </div>
+          </label>
+          <label for="rate">
+            Interest Rate
+            <div class="input-div">
+              <input type="number" id="rate" name="rate" class="input">
+              <div class="icon">%</div>
+            </div>
+          </label>
+        </div>
+        <p class="mortgage-type">Mortgage Type</p>
+        <div class="radio-label" id="repayment-radio">
+          <label for="repayment">
+            <input type="radio" value="repayment" name="type" class="repayment">
+            <p>Repayment</p>
+          </label>
+        </div>
+        <div class="radio-label" id="interest-radio">
+          <label for="interest-only">
+            <input type="radio" value="interest-only" name="type" class="interest">
+            <p>Interest Only</p>
+          </label>
+        </div>
+        <button class="calculate-button">🤳 Calculate Repayments</button>
+    </div>
+    <div class="section right">
+      <div class="gradient">
+        <div class="note-image"></div>
+      </div>
+      <h3 class="result-h3">Results shown here</h3>
+      <p class="note">
+        Complete the form and click "calculate repayments" to see
+        what your monthly repayment would be
+      </p>
+    </div>
+  </div>
+
+  <script src="./Mortgae.js"></script>
+</body>
+</html>
